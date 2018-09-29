@@ -17,4 +17,4 @@
   - Test the same text classifiers via the same techniques but on trigrams
   - The code is identical, except the `ngram_range` in line 583, as part of the *TfidfVectorizer* and the subsqeuent use of the *TF-IDF* vector
 
-
+[Back to README](https://github.com/Christopher-Loynes/DisasterDetectionTool/blob/master/README.md)

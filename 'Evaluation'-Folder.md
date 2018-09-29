@@ -10,7 +10,11 @@
     - Prevent artificially creating a disaster, since the volume of tweets in a specified radius is used for *DBSCAN*
     - No cross-validation is performed (too computationally expensive) 
 
-  - Confusion matrices, ROC curves, macro-average AUC and Accuracy values are calculated (since the *SMOTE oversampling* removes the class imbalance in the *Agg_Reduced* dataset) and misclassified tweets reviewed 
+  - Calculate:
+   - Confusion matrices
+   - ROC curves
+   - Macro-average AUC and macro-average Accuracy values
+     - Macro-average calculated, since the problem is multi-classification and the *SMOTE oversampling* removes the class imbalance in the *Agg_Reduced* dataset) and misclassified tweets reviewed 
 
   - *DBSCAN* clustering is performed on classified tweets from both the *Naives Bayes* and *linear SVC* classifiers
   - `Epsilon value` (radius) in line 1002 can be adjusted (this value is for both *Naive Bayes* and *linear SVC*)

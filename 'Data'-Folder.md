@@ -4,5 +4,7 @@
 
 **_2) gaz.csv.zip_** - an offline gazetteer, downloaded from http://download.geonames.org/export/dump/
 
+[Back to README](https://github.com/Christopher-Loynes/DisasterDetectionTool/blob/master/README.md)
+
 
 

@@ -18,3 +18,4 @@
    - A colour-coded map of the world is generated for each classifier, overlaying the location and the type of disaster detected
    - A .csv export is produced, which contains the location, disaster-type and coordinates of each disaster detected
 
+[Back to README](https://github.com/Christopher-Loynes/DisasterDetectionTool/blob/master/README.md)

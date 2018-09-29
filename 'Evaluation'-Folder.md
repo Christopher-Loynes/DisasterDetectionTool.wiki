@@ -1,12 +1,13 @@
 **The 'Evaluation’ folder contains 1 script:**
 
 **_1) Overall_Evaluation_**:
-  - The best variant of the *Naive Bayes* (benchmark) and the *linear SVC* (the best performing classifier from *testing* performed for the MSc thesis) are evaluated on increasingly larger subsets
-    - Controlled by adjusting the `p` value in line 17. Unigrams are used, based on the results obtained during the thesis but can be changed by adjusting the `ngram_range` in line 588. 
+  - The best variant of the *Naive Bayes* (benchmark) and the *linear SVC* (the best performing classifier from *testing* performed for the MSc thesis) are evaluated on increasingly larger sample subsets
+    - Controlled by adjusting the `p` value in line 17 
+    - Unigrams are used, based on results obtained during the thesis but can be changed by adjusting the `ngram_range` in line 588. 
 
   - *SMOTE oversampling*
     - Performed on the training dataset only, not the test dataset
-    - Prevent artifically creating a disaster, since the volume of tweets in a specified radius is used for *DBSCAN*
+    - Prevent artificially creating a disaster, since the volume of tweets in a specified radius is used for *DBSCAN*
     - No cross-validation is performed (too computationally expensive) 
 
   - Confusion matrices, ROC curves, macro-average AUC and Accuracy values are calculated (since the *SMOTE oversampling* removes the class imbalance in the *Agg_Reduced* dataset) and misclassified tweets reviewed 

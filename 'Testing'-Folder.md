@@ -1,3 +1,18 @@
+## Testing 
+  - 4 text classifiers are tested. In the thesis, this involved 8 different values for each parameter. Each parameter ia unique to the classifer. Below is the name of each classifier tested and the parameter adjusted.
+    - *Naive Bayes (benchmark)*: `alpha`
+    - *Linear Support Vector Classifier (SVC)*: `cost`
+    - *Logistic Regression*: `cost`
+    - *Random Forest*: `number of trees`, `splitting criterion`, `maximum tree depth`
+    
+  - All text classifiers tested using:
+    - *Term Frequency Inverse Document Frequency (TF-IDF)*
+      - *Unigrams, Bigrams & Trigrams*
+    - *Ten-fold cross-validation*
+    - *Stratified K-fold sampling*
+    - *Micro-average AUC scores (computed using ROC curves)*
+    - *Micro-average Accuracy scores*
+
 **The ‘Testing’ folder contains 3 scripts:**
 
 **_1) Unigrams_**:

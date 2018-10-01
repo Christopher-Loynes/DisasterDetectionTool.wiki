@@ -13,7 +13,7 @@
     - *Micro-average AUC scores (computed using ROC curves)*
     - *Micro-average Accuracy scores*
 
-## The ‘Testing’ folder contains 3 scripts:
+## The ‘Testing’ Folder Contains 3 Scripts:
 
 **_1) Unigrams_**:
   - Test the 4 text classifiers using:
